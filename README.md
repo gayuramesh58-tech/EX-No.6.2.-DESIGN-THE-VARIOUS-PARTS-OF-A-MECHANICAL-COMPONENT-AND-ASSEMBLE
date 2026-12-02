@@ -1,5 +1,5 @@
 # EX No.6.2.DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
-## DATE:
+## DATE:03/11/2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -48,6 +48,8 @@ If the components do not fit properly into the slots, it can be moved into the s
 ![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
 
 ## OUTPUT:
+<img width="640" height="671" alt="{BED71EB4-A3F5-418F-AA29-ACCF35C7E65F}" src="https://github.com/user-attachments/assets/337fb52c-1429-4867-bc03-2bda64dce5f8" />
+<img width="952" height="682" alt="{F6EF5703-C26E-4580-BF2E-244F85BB18A8}" src="https://github.com/user-attachments/assets/d1152f03-c3fa-4d04-88c8-8252288e4c0b" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
